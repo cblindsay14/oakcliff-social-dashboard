@@ -1,0 +1,18 @@
+index,metric,content_format,value
+0,views,Multi photo,6197
+1,views,Reels,4756
+2,views,Links,1562
+3,views,Photo,1402
+4,views,Stories,1293
+5,views,Multi media,137
+6,views,Others,60
+7,views,Text,12
+8,published_content,Photos,3
+9,published_content,Links,2
+10,published_content,Stories,2
+11,content_interactions,Multi photo,112
+12,content_interactions,Reels,55
+13,content_interactions,Stories,20
+14,content_interactions,Others,18
+15,content_interactions,Photo,12
+16,content_interactions,Links,11
